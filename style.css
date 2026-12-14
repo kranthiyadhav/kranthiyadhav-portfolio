@@ -2608,3 +2608,13 @@ button {
     align-items: flex-start;
   }
 }
+
+
+/* Bootstrap logo size */
+.skill-icon img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+

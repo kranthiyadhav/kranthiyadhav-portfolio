@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Bootstrap logo</title>
+  <rect width="512" height="512" rx="96" fill="#7952b3"/>
+  <path fill="#fff" d="M168 104h139c69 0 108 34 108 91 0 39-21 67-58 79 47 10 75 42 75 88 0 67-48 106-129 106H168c-18 0-30-12-30-30V134c0-18 12-30 30-30zm43 73v78h82c34 0 52-14 52-40 0-25-18-38-52-38zm0 142v86h91c38 0 58-15 58-43 0-29-20-43-58-43z" transform="translate(0 -30)"/>
+</svg>
